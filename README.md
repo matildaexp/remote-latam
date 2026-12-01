@@ -82,3 +82,4 @@ The listed companies are independently researched. We recommend that candidates 
 ## Related projects
 
 - Spain ([remote-es](https://github.com/remote-es/remotes))
+- Job Directory for Chile/LATAM ([trabajoremoto.cl/trabajos](https://trabajoremoto.cl/trabajos))
